@@ -14,5 +14,5 @@
 ## Navigation
 
 - [[Installation]] - Get started with GenomeManagement.
-- [[CLI-Tools]] - Learn how to use the command-line utilities.
-- [[Python-API]] - Developer documentation for the Python library.
+- [[CLI%E2%80%90Tools]] - Learn how to use the command-line utilities.
+- [[Python%E2%80%90API]] - Developer documentation for the Python library.
